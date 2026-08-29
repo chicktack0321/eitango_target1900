@@ -1,0 +1,18 @@
+# XcodeGenで生成されるため、.xcodeprojはコミットしない（project.ymlが唯一の正）
+*.xcodeproj/
+*.xcworkspace/
+
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcresult/
+
+.DS_Store
+
+# Claude Code のローカル設定（端末ごとの許可リスト。共有しない）
+.claude/settings.local.json
