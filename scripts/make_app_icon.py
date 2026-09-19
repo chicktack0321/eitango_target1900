@@ -17,7 +17,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "docs/assets/eitango-1900-logo.png"
+SRC = ROOT / "docs/assets/eitango-juken-logo.png"
 ASSETS = ROOT / "EitangoApp/Resources/Assets.xcassets"
 OUT_ICON = ASSETS / "AppIcon.appiconset/AppIcon-1024.png"
 OUT_LOGO_DIR = ASSETS / "AppLogo.imageset"
